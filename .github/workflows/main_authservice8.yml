@@ -51,9 +51,9 @@ jobs:
       - name: Login to Azure
         uses: azure/login@v2
         with:
-          client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_64296F49B3FF4B3BB347F4DCE8162CB5 }}
-          tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_BA3043608A644C209BDE6EF34F5E43F5 }}
-          subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_1B7A1938C5C645C59F3025EBE0EDBAC5 }}
+          client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_BF76C88B3B384FA6A41D6CBF164A8264 }}
+          tenant-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_924260778FCF4E67A27E59AB2E7D7CB7 }}
+          subscription-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_6FDB283EF8D5492FA25D2F0A82C61AF1 }}
 
       - name: Deploy to Azure Web App
         id: deploy-to-webapp
@@ -62,4 +62,5 @@ jobs:
           app-name: 'AuthService8'
           slot-name: 'Production'
           package: .
+
           
